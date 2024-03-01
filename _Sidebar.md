@@ -4,7 +4,7 @@
 ## **Week 0: Git**
 - [Apa itu git](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/GIT#git-apatu-banh)
 - [Instalasi git](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/GIT#instalasi)
-- [Perintah(command) dasar git](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/#perintah-dasar)
+- [Perintah(command) dasar git](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/GIT#perintah-dasar)
 ## **Week 1: Laravel: MVC**
 - [Kode Status HTTP](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel-:-MVC#http-status-codes)
 - [Konsep + Implementasi MVC](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel-:-MVC#konsep-mvc-model---view---controller)
