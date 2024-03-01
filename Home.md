@@ -1,1 +1,1 @@
-Welcome to the camin-2024test wiki!
+Welcome to the camin-2024 wiki!
