@@ -318,7 +318,7 @@ Route::get('/camin', function() {
             ],
         ]
     ]);
-);
+});
 ```
 
 # Controller
