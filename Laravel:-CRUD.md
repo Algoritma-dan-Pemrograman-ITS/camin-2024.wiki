@@ -1,5 +1,5 @@
 # Sebelum Memulai Modul
-Buatlah sebuah project Laravel baru dengan nama `camin-2024`
+Buatlah sebuah project Laravel baru dengan nama `camin-2023`
 <br><img width="385" alt="image" src="https://user-images.githubusercontent.com/87473932/216318336-f84d4f38-5a86-45eb-add4-de9f303f913c.png">
 
 # Connect to Database
