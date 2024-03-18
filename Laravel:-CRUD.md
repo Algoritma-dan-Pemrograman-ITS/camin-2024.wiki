@@ -183,7 +183,7 @@ Kemudian cek hasil relasi kedua record.
 <br><img width="230" alt="image" src="https://user-images.githubusercontent.com/87473932/216427267-3900cd1a-a6f4-400e-8dff-5444606d8ddf.png">
 <br><img width="402" alt="image" src="https://user-images.githubusercontent.com/87473932/216427632-93f70af4-c153-4b5e-92fd-4d6c6eb3373c.png">
 
-# CRUD (Create, Read, Update, Delete)
+# CRUD
 Dalam pemrograman komputer, Create, Read, Update, dan Delete (CRUD) adalah empat operasi dasar penyimpanan persisten. CRUD juga terkadang digunakan untuk mendeskripsikan konvensi interface pengguna yang memfasilitasi tampilan, pencarian, dan perubahan informasi menggunakan formulir dan laporan berbasis komputer.
 
 CRUD adalah empat fungsi dasar yang seharusnya dapat dilakukan oleh sebuah model.
