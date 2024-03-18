@@ -13,4 +13,8 @@
     - [View](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel-:-MVC#view)  
     - [Controller](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel-:-MVC#controller)
 ## **Week 2: Laravel: CRUD**
+- [Connect Database](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#connect-to-database)
+- [Migration](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#migration)
+- [Eloquent](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#eloquent-orm)
+- [CRUD](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#crud)
 ## **Week 3: Docker**
