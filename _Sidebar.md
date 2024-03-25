@@ -17,4 +17,4 @@
 - [Migration](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#migration)
 - [Eloquent](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#eloquent-orm)
 - [CRUD](https://github.com/Algoritma-dan-Pemrograman-ITS/camin-2024/wiki/Laravel:-CRUD#crud)
-## **Week 3: Docker**
+## **Week 3: Laravel: Deployment**
