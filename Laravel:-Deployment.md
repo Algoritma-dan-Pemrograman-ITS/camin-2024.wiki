@@ -63,7 +63,7 @@ server {
 ## Upload Laravel project
 
 ```shell
-git clone https://github.com/rosyhaqqy/contoh.git
+git clone https://github.com/rosyhaqqy/contoh-alpro.git
 ```
 
 ## Buat new Database
